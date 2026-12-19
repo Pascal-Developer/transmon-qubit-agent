@@ -1,0 +1,15 @@
+{
+  "data_range": {
+    "ec_min": 0.15,
+    "ec_max": 0.35,
+    "ratio_min": 30,
+    "ratio_max": 90
+  },
+  "model_trained": true,
+  "trained_range": {
+    "ec_min": 0.15,
+    "ec_max": 0.35,
+    "ratio_min": 30,
+    "ratio_max": 90
+  }
+}
